@@ -1,0 +1,836 @@
+@import "@fontsource-variable/dm-sans/wght.css";
+@import "@fontsource-variable/bricolage-grotesque/wght.css";
+.papier {
+  --ink: #191b1a;
+  --muted: #525852;
+  --line: #d8dad3;
+  --accent: #c94325;
+  --light: #f6f6f0;
+  --display: "Bricolage Grotesque Variable", "Arial", sans-serif;
+  --body: "DM Sans Variable", Arial, sans-serif;
+}
+.papier * {
+  box-sizing: border-box;
+}
+.papier {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+.papier {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font: 1rem/1.52 var(--body);
+  -webkit-text-size-adjust: 100%;
+}
+.papier button,
+.papier input,
+.papier select,
+.papier textarea {
+  font: inherit;
+}
+.papier button,
+.papier a,
+.papier input,
+.papier select,
+.papier textarea {
+  touch-action: manipulation;
+}
+.papier a {
+  color: inherit;
+}
+.papier button {
+  cursor: pointer;
+}
+.papier .shell {
+  max-width: 1140px;
+  width: calc(100% - 84px);
+  margin: auto;
+}
+.papier .top {
+  border-bottom: 1px solid var(--line);
+}
+.papier .top-inner,
+.papier .footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.papier .top-inner {
+  min-height: 72px;
+}
+.papier .logo,
+.papier .footer-inner > span {
+  display: inline-flex;
+  align-items: baseline;
+  text-decoration: none;
+  font: 800 2.05rem/0.94 var(--display);
+  letter-spacing: -0.085em;
+}
+.papier .logo-dot,
+.papier .section-head h2 span,
+.papier .modal h2 span {
+  color: var(--accent);
+}
+.papier .mark {
+  align-self: center;
+  position: relative;
+  width: 31px;
+  height: 29px;
+  margin-right: 0.55rem;
+}
+.papier .mark i {
+  display: block;
+  width: 23px;
+  height: 13px;
+  border: 2px solid var(--ink);
+  background: white;
+  transform: skewY(-14deg);
+  position: absolute;
+  left: 1px;
+}
+.papier .mark i:first-child {
+  top: 13px;
+}
+.papier .mark i:nth-child(2) {
+  top: 8px;
+}
+.papier .mark i:last-child {
+  top: 3px;
+  background: #f97350;
+}
+.papier .context {
+  font-weight: 550;
+  font-size: 0.9rem;
+}
+.papier .context b {
+  color: #899087;
+  margin: 0 0.42rem;
+  font-weight: 400;
+}
+.papier .intro {
+  display: grid;
+  grid-template-columns: 1.02fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+  padding: clamp(2rem, 4.5vw, 4.2rem) 0;
+  border-bottom: 1px solid var(--line);
+}
+.papier .intro-copy {
+  padding: 0.3rem 0;
+}
+.papier .eyebrow {
+  margin: 0 0 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-transform: uppercase;
+  font-weight: 720;
+  font-size: 0.78rem;
+  letter-spacing: 0.115em;
+  line-height: 1.45;
+}
+.papier .accent-line {
+  display: inline-block;
+  height: 3px;
+  width: 26px;
+  background: var(--accent);
+  flex: none;
+}
+.papier .intro h1 {
+  font: 700 clamp(3.25rem, 6.4vw, 5.9rem)/0.94 var(--display);
+  letter-spacing: -0.083em;
+  margin: 0;
+}
+.papier .intro h1 em {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.085em;
+  color: var(--accent);
+}
+.papier .lead {
+  font-size: clamp(1rem, 1.5vw, 1.13rem);
+  color: var(--muted);
+  max-width: 38ch;
+  margin: 1.35rem 0;
+}
+.papier .primary,
+.papier .alt {
+  border: 1px solid var(--ink);
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.72rem 1.15rem;
+  background: var(--ink);
+  color: white;
+  font-weight: 650;
+  text-decoration: none;
+  min-height: 45px;
+}
+.papier .primary:hover {
+  background: #383c36;
+}
+.papier .alt {
+  color: var(--ink);
+  background: white;
+}
+.papier .alt:hover,
+.papier .products button:hover {
+  background: #f1f2ed;
+}
+.papier .start {
+  margin-top: 0.1rem;
+}
+.papier .sample {
+  --stock: #ff8256;
+  --tint: #f1dcc7;
+  --art: #211e1b;
+  position: relative;
+  background: var(--tint);
+  height: clamp(240px, 25vw, 315px);
+  overflow: hidden;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  border: 1px solid #00000012;
+  border-radius: 6px;
+}
+.papier .sample.violet {
+  --stock: #c1acee;
+  --tint: #e5e0ed;
+  --art: #30213d;
+}
+.papier .sample.green {
+  --stock: #c6df7d;
+  --tint: #e1e6d6;
+  --art: #273a24;
+}
+.papier .sample.blue {
+  --stock: #a1bfea;
+  --tint: #dbe4ef;
+  --art: #1f3044;
+}
+.papier .sample-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(#3c343128 0.8px, transparent 0.9px);
+  background-size: 9px 9px;
+}
+.papier .sheet,
+.papier .sheet-back {
+  width: 57%;
+  height: 74%;
+  position: absolute;
+  left: 23%;
+  top: 12%;
+  border: 1px solid #241d2233;
+}
+.papier .sheet-back {
+  background: #fcfcf6;
+  transform: rotate(7deg) translate(5%, 0);
+  box-shadow: 8px 10px 14px #4c3b332e;
+}
+.papier .sheet {
+  background: var(--stock);
+  transform: rotate(-7deg);
+  display: flex;
+  flex-direction: column;
+  padding: 4.1% 4.3% 3.5%;
+  box-shadow:
+    1px 2px #ffffee,
+    2px 4px #8b8176,
+    3px 5px #fcf4e4,
+    7px 11px 16px #4c3b332b;
+  color: var(--art);
+  overflow: hidden;
+}
+.papier .sample-top,
+.papier .sample-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font: 700 clamp(0.61rem, 0.76vw, 0.72rem)/1 var(--body);
+  letter-spacing: 0.01em;
+}
+.papier .sample-top {
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 4%;
+}
+.papier .sample-bottom {
+  border-top: 1px solid currentColor;
+  padding-top: 4%;
+  margin-top: auto;
+}
+.papier .sample-name {
+  font: 750 clamp(1.4rem, 3.1vw, 2.8rem)/1 var(--display);
+  letter-spacing: -0.08em;
+  margin: 1% 0 3%;
+  white-space: nowrap;
+}
+.papier .sample-name b {
+  opacity: 0.7;
+}
+.papier .art {
+  position: relative;
+  flex: 1;
+  min-height: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+.papier .art i {
+  display: block;
+  width: 38%;
+  height: 80%;
+  border-radius: 52% 48% 52% 48%;
+  border: 2.4px solid var(--art);
+  background: repeating-radial-gradient(
+    ellipse at center,
+    transparent 0 3px,
+    var(--art) 3.6px 5px,
+    transparent 5.5px 7px
+  );
+  transform: rotate(-22deg);
+}
+.papier .art i + i {
+  margin-left: -11%;
+  transform: rotate(22deg);
+}
+.papier .art i:last-child {
+  transform: rotate(-22deg);
+}
+.papier .swatch {
+  position: absolute;
+  bottom: 5%;
+  left: 4%;
+  display: flex;
+  gap: 3px;
+}
+.papier .swatch i {
+  width: 10px;
+  height: 10px;
+  background: #42a9be;
+  border-radius: 50%;
+}
+.papier .swatch i:nth-child(2) {
+  background: #c54d80;
+}
+.papier .swatch i:nth-child(3) {
+  background: #e7b94d;
+}
+.papier .swatch i:nth-child(4) {
+  background: #262922;
+}
+.papier .workspace {
+  padding: 2.65rem 0 3.5rem;
+}
+.papier .section-head {
+  margin-bottom: 1.3rem;
+}
+.papier .section-head .eyebrow {
+  margin-bottom: 0.45rem;
+}
+.papier .section-head h2,
+.papier .modal h2 {
+  font: 650 clamp(2rem, 4vw, 3.15rem)/1.05 var(--display);
+  letter-spacing: -0.065em;
+  margin: 0;
+}
+.papier .layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(245px, 1fr);
+  gap: clamp(1rem, 3vw, 2.3rem);
+  align-items: start;
+}
+.papier .card,
+.papier .ticket {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.papier .card {
+  padding: clamp(1.15rem, 2.4vw, 2rem);
+}
+.papier .form {
+  display: grid;
+  gap: 1.25rem;
+}
+.papier .form fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.papier .form legend,
+.papier .form label {
+  font-size: 0.91rem;
+  font-weight: 670;
+  color: #31352f;
+}
+.papier .form label {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: start;
+  column-gap: 0.4em;
+}
+.papier .form label small {
+  font: 400 0.82rem/1.6 var(--body);
+  color: #595e56;
+}
+.papier .products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+.papier .products button {
+  font-size: 0.9rem;
+  min-height: 42px;
+  font-weight: 600;
+  border: 1px solid #bfc4b9;
+  padding: 0.43rem 0.82rem;
+  border-radius: 4px;
+  background: white;
+  color: var(--ink);
+}
+.papier .products button[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: white;
+}
+.papier .row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.papier input,
+.papier select,
+.papier textarea {
+  background: #fff;
+  border: 1px solid #b8beb3;
+  border-radius: 4px;
+  color: #20241f;
+  width: 100%;
+  min-width: 0;
+  padding: 0.65rem 0.72rem;
+  line-height: 1.3;
+}
+.papier .form input,
+.papier .form select,
+.papier .form textarea {
+  margin-top: 0.4rem;
+  font-weight: 450;
+  font-size: 1rem;
+}
+.papier select {
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #444 50%),
+    linear-gradient(135deg, #444 50%, transparent 50%);
+  background-position:
+    calc(100% - 16px) 53%,
+    calc(100% - 11px) 53%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+  padding-right: 2.1rem;
+}
+.papier textarea {
+  resize: vertical;
+}
+.papier .form .primary {
+  justify-self: start;
+}
+.papier .ticket {
+  background: var(--light);
+  padding: clamp(1.2rem, 2.6vw, 2rem);
+}
+.papier .ticket-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+.papier .printer-bars {
+  width: 42px;
+  height: 14px;
+  background: repeating-linear-gradient(
+    90deg,
+    #30352d 0 2px,
+    transparent 2px 5px,
+    #30352d 5px 6px,
+    transparent 6px 8px
+  );
+}
+.papier .ticket-title {
+  font: 660 2.2rem/1 var(--display);
+  letter-spacing: -0.06em;
+  margin: 1.8rem 0 1rem;
+}
+.papier .ticket dl {
+  margin: 0;
+  border-top: 1px dashed #a3aa9c;
+  padding: 0.55rem 0;
+  border-bottom: 1px dashed #a3aa9c;
+}
+.papier .ticket dl div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.1rem;
+  padding: 0.36rem 0;
+  font-size: 0.93rem;
+}
+.papier .ticket dt {
+  color: #555e51;
+}
+.papier .ticket dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 650;
+}
+.papier .ticket-note {
+  color: #4c5548;
+  font-size: 0.9rem;
+  margin: 1rem 0 0;
+  max-width: 38ch;
+}
+.papier .footer {
+  border-top: 1px solid var(--line);
+}
+.papier .footer-inner {
+  min-height: 76px;
+}
+.papier .footer-inner > span {
+  font-size: 1.5rem;
+}
+.papier .footer p {
+  font-size: 0.87rem;
+  color: var(--muted);
+}
+.papier .footer p a {
+  text-underline-offset: 0.15em;
+}
+.papier dialog {
+  color: var(--ink);
+  border: none;
+  border-radius: 10px;
+  padding: 0;
+  width: min(535px, calc(100% - 24px));
+  max-height: 90vh;
+  box-shadow: 0 14px 70px #181d1b4d;
+}
+.papier dialog::backdrop {
+  background: #181b19a6;
+}
+.papier .modal {
+  padding: clamp(1.35rem, 4vw, 2rem);
+  position: relative;
+}
+.papier .modal .x {
+  border: 0;
+  background: #eee;
+  font-size: 1.5rem;
+  width: 38px;
+  height: 38px;
+  line-height: 1;
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  border-radius: 50%;
+}
+.papier .modal p:not(.eyebrow) {
+  color: var(--muted);
+}
+.papier .modal textarea {
+  background: #f7f8f4;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.papier .actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-top: 0.9rem;
+}
+.papier .mail {
+  font-size: 0.91rem;
+}
+.papier .status {
+  min-height: 1.3em;
+  margin: 0.4rem 0 0;
+}
+.papier .primary:focus-visible,
+.papier a:focus-visible,
+.papier button:focus-visible,
+.papier input:focus-visible,
+.papier textarea:focus-visible,
+.papier select:focus-visible {
+  outline: 3px solid #1476a5;
+  outline-offset: 3px;
+}
+@media (max-width: 800px) {
+  .papier .shell {
+    width: calc(100% - 40px);
+  }
+  .papier .intro {
+    gap: 1.7rem;
+  }
+  .papier .layout {
+    grid-template-columns: minmax(0, 1.5fr) minmax(220px, 1fr);
+    gap: 1rem;
+  }
+  .papier .row {
+    gap: 0.7rem;
+  }
+  .papier .sample {
+    height: 248px;
+  }
+}
+@media (max-width: 650px) {
+  .papier .shell {
+    width: calc(100% - 32px);
+  }
+  .papier .top-inner {
+    min-height: 58px;
+  }
+  .papier .logo {
+    font-size: 1.72rem;
+  }
+  .papier .context {
+    font-size: 0.78rem;
+  }
+  .papier .context b {
+    margin: 0 0.1rem;
+  }
+  .papier .intro {
+    grid-template-columns: 1fr;
+    gap: 1.45rem;
+    padding: 1.8rem 0;
+  }
+  .papier .intro h1 {
+    font-size: clamp(3.4rem, 13vw, 4.8rem);
+  }
+  .papier .intro .lead {
+    margin: 0.85rem 0 1rem;
+  }
+  .papier .eyebrow {
+    font-size: 0.76rem;
+  }
+  .papier .sample {
+    height: 190px;
+  }
+  .papier .sheet,
+  .papier .sheet-back {
+    width: 46%;
+    left: 28%;
+    height: 77%;
+    top: 10%;
+  }
+  .papier .sheet {
+    padding: 2% 3%;
+  }
+  .papier .sample-name {
+    font-size: 1.55rem;
+  }
+  .papier .layout {
+    grid-template-columns: 1fr;
+  }
+  .papier .workspace {
+    padding: 1.8rem 0 2.3rem;
+  }
+  .papier .ticket-title {
+    margin: 1.1rem 0 0.8rem;
+  }
+  .papier .products button {
+    padding: 0.45rem 0.65rem;
+  }
+  .papier .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 1rem 0;
+    gap: 0.3rem;
+  }
+  .papier .footer-inner p {
+    margin: 0;
+  }
+  .papier .form .primary {
+    width: 100%;
+  }
+}
+@media (max-width: 370px) {
+  .papier .row {
+    grid-template-columns: 1fr;
+  }
+  .papier .context {
+    max-width: 42%;
+    text-align: right;
+  }
+  .papier .sheet,
+  .papier .sheet-back {
+    width: 58%;
+    left: 21%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .papier {
+    scroll-behavior: auto;
+  }
+}
+.papier .audit-main {
+  max-width: 800px;
+  padding-top: 2.8rem;
+  padding-bottom: 3rem;
+}
+.papier .audit-title h1 {
+  font: 700 clamp(2.4rem, 6vw, 4.1rem)/1 var(--display);
+  letter-spacing: -0.065em;
+  margin: 0.4rem 0;
+}
+.papier .audit-title h1 span {
+  color: var(--accent);
+}
+.papier .audit-title > p:last-child {
+  color: var(--muted);
+  font-size: 1.12rem;
+}
+.papier .audit-form {
+  background: #f7f8f3;
+  margin-top: 1.5rem;
+}
+.papier .audit-form .fine,
+.papier .fine {
+  font-size: 0.88rem;
+  color: #52594f;
+  line-height: 1.55;
+  margin: 0.3rem 0;
+}
+.papier .audit-form summary {
+  cursor: pointer;
+}
+.papier .audit-form details > p {
+  font-size: 0.95rem;
+}
+.papier .error {
+  color: #a92c12;
+}
+.papier .score-line {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  padding: 1.2rem;
+  background: var(--light);
+  border-left: 4px solid var(--accent);
+  margin: 1.2rem 0;
+}
+.papier .score-line > b {
+  font: 740 3.4rem/0.95 var(--display);
+  letter-spacing: -0.07em;
+}
+.papier .score-line > b small {
+  font-size: 1.3rem;
+  color: var(--muted);
+}
+.papier .score-line p {
+  margin: 0;
+}
+.papier .audit-result-head h2 {
+  font: 650 2.25rem/1.08 var(--display);
+  letter-spacing: -0.055em;
+  margin: 0.3rem 0;
+}
+.papier .source-url {
+  overflow-wrap: anywhere;
+}
+.papier .criteria article {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.papier .criteria article > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.papier .criteria h3 {
+  font: 650 1.15rem var(--display);
+  margin: 0;
+}
+.papier .criteria p {
+  margin: 0.3rem 0;
+  color: var(--muted);
+}
+.papier .criteria span {
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+.papier .present {
+  color: #316242;
+}
+.papier .missing {
+  color: #9d401f;
+}
+.papier .audit-result > .fine {
+  margin: 1rem 0;
+}
+.papier .audit-result {
+  padding-top: 1.2rem;
+}
+.papier .why {
+  margin-top: 1.2rem;
+  max-width: 66ch;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.papier .why summary {
+  font-weight: 650;
+  cursor: pointer;
+  color: var(--ink);
+}
+.papier .why a {
+  text-underline-offset: 0.15em;
+}
+.papier .audit-form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+@media print {
+  .papier {
+    background: white;
+  }
+  .papier .top,
+  .papier .audit-title,
+  .papier .audit-form,
+  .papier .print-report,
+  .papier .error {
+    display: none;
+  }
+  .papier .shell {
+    width: 100%;
+    max-width: 100%;
+  }
+  .papier .audit-main,
+  .papier .audit-result {
+    padding: 0;
+  }
+  .papier .criteria article {
+    break-inside: avoid;
+  }
+  .papier .score-line {
+    margin: 0.7rem 0;
+    padding: 0.6rem;
+  }
+  .papier .audit-result-head h2 {
+    font-size: 1.6rem;
+  }
+  .papier .criteria article {
+    padding: 0.4rem 0;
+  }
+  .papier .source-url {
+    text-decoration: none;
+  }
+}

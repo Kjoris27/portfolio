@@ -1,0 +1,134 @@
+[
+  {
+    "url": "https://labonnesemence.net/contact/",
+    "checkedAt": "2026-12-05T15:01:44.973Z",
+    "title": "Contact – IMPPRIMERIE LA BONNE SEMENCE",
+    "score": 20,
+    "criteria": [
+      {
+        "name": "Contact direct",
+        "found": true,
+        "evidence": "Lien de contact, adresse e-mail ou lien WhatsApp repéré.",
+        "tip": "Afficher un moyen de joindre rapidement l’équipe qui établit les devis."
+      },
+      {
+        "name": "Prestation ou support",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Proposer une liste courte des prestations que l’atelier chiffre le plus souvent."
+      },
+      {
+        "name": "Format ou dimensions",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Donner le choix entre les formats courants et une dimension libre."
+      },
+      {
+        "name": "Quantité ou tirage",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Demander un nombre d’exemplaires avant la transmission du brief."
+      },
+      {
+        "name": "Date de livraison souhaitée",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Prévoir une date souhaitée avec une option « À convenir »."
+      }
+    ],
+    "details": {
+      "viewport": true,
+      "fields": 5,
+      "forms": 2,
+      "h1": 1
+    }
+  },
+  {
+    "url": "https://int-images.com/contact.html",
+    "checkedAt": "2026-12-05T15:01:45.627Z",
+    "title": "INTERNATIONAL IMAGE'S",
+    "score": 40,
+    "criteria": [
+      {
+        "name": "Contact direct",
+        "found": true,
+        "evidence": "Lien de contact, adresse e-mail ou lien WhatsApp repéré.",
+        "tip": "Afficher un moyen de joindre rapidement l’équipe qui établit les devis."
+      },
+      {
+        "name": "Prestation ou support",
+        "found": true,
+        "evidence": "Champ repéré : MESSAGE CONCERNE SERIGRAPHIE",
+        "tip": "Proposer une liste courte des prestations que l’atelier chiffre le plus souvent."
+      },
+      {
+        "name": "Format ou dimensions",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Donner le choix entre les formats courants et une dimension libre."
+      },
+      {
+        "name": "Quantité ou tirage",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Demander un nombre d’exemplaires avant la transmission du brief."
+      },
+      {
+        "name": "Date de livraison souhaitée",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Prévoir une date souhaitée avec une option « À convenir »."
+      }
+    ],
+    "details": {
+      "viewport": false,
+      "fields": 16,
+      "forms": 1,
+      "h1": 0
+    }
+  },
+  {
+    "url": "https://www.imprimerie-vaujours-ctcopy.fr/contact",
+    "checkedAt": "2026-12-05T15:02:09.495Z",
+    "title": "Contactez l'imprimerie CT Copy localisée à Vaujours",
+    "score": 20,
+    "criteria": [
+      {
+        "name": "Contact direct",
+        "found": true,
+        "evidence": "Lien de contact, adresse e-mail ou lien WhatsApp repéré.",
+        "tip": "Afficher un moyen de joindre rapidement l’équipe qui établit les devis."
+      },
+      {
+        "name": "Prestation ou support",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Proposer une liste courte des prestations que l’atelier chiffre le plus souvent."
+      },
+      {
+        "name": "Format ou dimensions",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Donner le choix entre les formats courants et une dimension libre."
+      },
+      {
+        "name": "Quantité ou tirage",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Demander un nombre d’exemplaires avant la transmission du brief."
+      },
+      {
+        "name": "Date de livraison souhaitée",
+        "found": false,
+        "evidence": "Champ dédié non repéré dans le HTML reçu.",
+        "tip": "Prévoir une date souhaitée avec une option « À convenir »."
+      }
+    ],
+    "details": {
+      "viewport": false,
+      "fields": 5,
+      "forms": 1,
+      "h1": 1
+    }
+  }
+]
