@@ -1,5 +1,5 @@
-export type Estate = {id:string;title:string;district:string;kind:string;deal:string;price:number;beds:number;baths:number;features:string[];description:string;photos:string[];sample:boolean;state:string;views:number;};
-export const types = ["Villa","Appartement","Studio","Chambre","Terrain"];
+export type Estate = {id:string;title:string;district:string;kind:string;deal:string;price:number;beds:number;baths:number;features:string[];description:string;photos:string[];sample:boolean;state:string;views:number;category?:string;minStay?:number;visitStart?:string;visitEnd?:string;visitSunday?:boolean};
+export const types = ["Chambre","Chambre-salon","2 chambres-salon","3 chambres-salon","Pièce","Studio","Villa","Appartement","Terrain"];
 export const options = ["Cuisine","Parking","Climatisation","Meublé","Gardien"];
 const base = "/atelier-medias/";
 const rows = [
@@ -11,5 +11,5 @@ const rows = [
   ["villa-adidogome","Villa familiale à Adidogomé","Adidogomé","Villa","Vente",45000000,4,3,["Cuisine","Parking","Climatisation"],"Une maison familiale et son jardin, à découvrir sur rendez-vous.",["immo-hero","immo-villa"]]
 ] as const;
 export const seeds:Estate[] = rows.map(([id,title,district,kind,deal,price,beds,baths,features,description,photos])=>({
-  id,title,district,kind,deal,price,beds,baths,features:[...features],description,photos:photos.map(p=>base+p+".webp"),sample:true,state:"Disponible",views:0
+  id,title,district,kind,deal,price,beds,baths,features:[...features],description,photos:photos.map(p=>base+p+".webp"),sample:true,state:"Disponible",views:0,category:kind==="Terrain"?"Terrain à vendre":([...features] as string[]).includes("Meublé")?"Appartement meublé":"Location simple",minStay:1
 }));
