@@ -18,4 +18,4 @@ export function useAction(){const [busy,working]=useState(false),[error,fail]=us
 export function Mark({plant=false}:{plant?:boolean}){return <span className="at-mark" aria-hidden="true">{plant?"✿":"⌂"}</span>}
 export function Field({children,label}:{children:React.ReactNode;label:string}){return <label className="at-field"><span>{label}</span>{children}</label>}
 export function Feedback({error}:{error:string}){return error?<p className="at-error" role="alert">{error}</p>:null}
-export function Footer({brand}:{brand:string}){return <footer className="at-footer"><span>{brand}</span><span>Prototype de Joseph Edim · <a href="mailto:edimjoseph04@gmail.com">Contacter le développeur</a></span></footer>}
+export function Footer({brand,miabe=false}:{brand:string;miabe?:boolean}){return <footer className="at-footer"><span>{brand}</span>{miabe?<span>Lomé · <a href={phoneLink("22898545993","Bonjour Miabe Residence, je souhaite vous contacter.")} target="_blank" rel="noreferrer">Contacter l’agence</a></span>:<span>Prototype de Joseph Edim · <a href="mailto:edimjoseph04@gmail.com">Contacter le développeur</a></span>}</footer>}
